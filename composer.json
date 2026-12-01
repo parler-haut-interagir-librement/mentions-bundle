@@ -26,7 +26,7 @@
         "ext-mbstring": "*",
         "doctrine/dbal": "^4.6",
         "doctrine/orm": "^3.8",
-        "phil/notifications-bundle": "^0.3@dev || ^0.4@dev",
+        "phil/notifications-bundle": "^0.5@dev",
         "phil/resource": "^0.1@dev",
         "phil/ujo": "^0.1@dev",
         "psr/clock": "^1.0",
@@ -52,7 +52,7 @@
         "symfony/messenger": "^8.2",
         "symfony/panther": "^2.4",
         "symfony/twig-bundle": "^8.2",
-        "twig/twig": "^3.31"
+        "twig/twig": "^3.31.1"
     },
     "suggest": {
         "phil/block-editor-bundle": "For the editor's @ menu on the members of the directory, and the endpoint the autocomplete controller calls",

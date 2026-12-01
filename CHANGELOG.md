@@ -4,6 +4,18 @@ All notable changes to `phil/mentions-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.2-alpha - 2026-12-01
+
+### Changed
+
+- The development requirements take `twig/twig` 3.31.1 or later, which fixes the advisories of its sandbox published on
+  2026-11-24.
+
+### Security
+
+- Requires `phil/notifications-bundle` 0.5, the minor version published on 2026-12-01: 0.3 is no longer accepted, whose
+  `first_success` channels put a message holding the address or the phone number on the bus until 0.4.0-alpha.
+
 ## 0.2.1-alpha - 2026-11-24
 
 ### Changed
