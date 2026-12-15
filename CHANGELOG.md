@@ -6,6 +6,18 @@ All notable changes to `phil/mentions-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.4-alpha - 2026-12-15
+
+### Security
+
+- Requires `phil/notifications-bundle` 0.6.0-alpha, its latest security release; 0.5 is no longer accepted.
+
+### Changed
+
+- The development requirements accept `phil/settings-bundle` 0.3, the minor version its main branch opens, as well as
+  0.2.
+- Accepts `phil/ujo` 0.2, the minor version its main branch opens, as well as 0.1.
+
 ## 0.2.3-alpha - 2026-12-08
 
 ### Security
