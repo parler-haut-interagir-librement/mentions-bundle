@@ -6,6 +6,29 @@ All notable changes to `phil/mentions-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.3.0-alpha - 2026-12-22
+
+### Added
+
+- `user_blocks` names the `UserBlocks` service of `phil/user-blocks`: an author no longer mentions a member who blocks
+  them, or whom they block; the member is left out like one who may not see the content, neither recorded nor notified.
+  The port is `Application\Contract\MentionInteractions`, every member mentioned by `AllMentions` without it.
+
+### Changed
+
+- Requires `phil/ujo` 0.3, the minor version published on 2026-12-18, and no earlier one.
+- The development requirements take `phil/settings-bundle` 0.4, the minor version published on 2026-12-18, and no
+  earlier one.
+- The development requirements take `phil/comments-bundle` 0.4, the minor version released with it, and no earlier one.
+
+### Security
+
+- Refuses `twig/twig` before 3.32.1 when installed: the security release of Twig of 2026-12-21 fixes the advisories on
+  the earlier versions, which are no longer accepted. The advisories fixed: `CVE-2026-156287` (high), `CVE-2026-156288`,
+  `CVE-2026-156285` and `CVE-2026-156286`.
+- Requires `phil/notifications-bundle` 0.7.2-alpha, its latest security release; earlier versions are no longer
+  accepted.
+
 ## 0.2.5-alpha - 2026-12-16
 
 ### Security

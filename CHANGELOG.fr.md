@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=91a4e139475cd3c9d1493ba50e9877dc9f04435a1a0777334a8205645325cf10 -->
+<!-- phil-dev source-sha256=2e589d93043846fcfced8e55b69b0aa8bd81881b43c97b7a61150d530c640e6a -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,30 @@
 Tous les changements notables de `phil/mentions-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.0-alpha - 2026-12-22
+
+### Ajouté
+
+- `user_blocks` nomme le service `UserBlocks` de `phil/user-blocks` : un auteur ne mentionne plus un membre qui le
+  bloque, ou qu'il bloque ; le membre est écarté comme celui qui ne peut pas voir le contenu, ni enregistré ni notifié.
+  Le port est `Application\Contract\MentionInteractions`, chaque membre mentionné par `AllMentions` sans lui.
+
+### Modifié
+
+- Exige `phil/ujo` 0.3, la version mineure publiée le 2026-12-18, et aucune plus ancienne.
+- Les dépendances de développement prennent `phil/settings-bundle` 0.4, la version mineure publiée le 2026-12-18, et
+  aucune plus ancienne.
+- Les dépendances de développement prennent `phil/comments-bundle` 0.4, la version mineure qui sort avec lui, et aucune
+  plus ancienne.
+
+### Sécurité
+
+- Refuse `twig/twig` avant la 3.32.1 quand il est installé : la version de sécurité de Twig du 2026-12-21 corrige les
+  avis sur les versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé),
+  `CVE-2026-156288`, `CVE-2026-156285` et `CVE-2026-156286`.
+- Exige `phil/notifications-bundle` 0.7.2-alpha, son dernier correctif de sécurité ; les versions antérieures ne sont
+  plus acceptées.
 
 ## 0.2.5-alpha - 2026-12-16
 
