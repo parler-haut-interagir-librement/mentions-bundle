@@ -6,6 +6,17 @@ All notable changes to `phil/mentions-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.3.1-alpha - 2026-12-26
+
+### Changed
+
+- Accepts `phil/ujo` 0.4, the minor version its main branch opens, as well as 0.3.
+- The development requirements name `phil/bench`, which runs the benchmarks.
+
+### Security
+
+- Requires `phil/notifications-bundle` 0.8.0-alpha, its latest security release; earlier versions are no longer accepted.
+
 ## 0.3.0-alpha - 2026-12-22
 
 ### Added

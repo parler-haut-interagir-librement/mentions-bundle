@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=2e589d93043846fcfced8e55b69b0aa8bd81881b43c97b7a61150d530c640e6a -->
+<!-- phil-dev source-sha256=bfc91518d13073ee8b1e996cd2accb318e58aa2cb2552a989c3b5e83c0f67f01 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,18 @@
 Tous les changements notables de `phil/mentions-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.1-alpha - 2026-12-26
+
+### Modifié
+
+- Accepte `phil/ujo` 0.4, la version mineure qu'ouvre sa branche principale, ainsi que 0.3.
+- Les dépendances de développement nomment `phil/bench`, qui exécute les bancs d'essai.
+
+### Sécurité
+
+- Exige `phil/notifications-bundle` 0.8.0-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
 
 ## 0.3.0-alpha - 2026-12-22
 
