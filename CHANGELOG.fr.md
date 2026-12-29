@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=bfc91518d13073ee8b1e996cd2accb318e58aa2cb2552a989c3b5e83c0f67f01 -->
+<!-- phil-dev source-sha256=3940df4f5aa1a892349335d91245d2b170191483f5ae57d76aec6ab958b43f1a -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,18 @@
 Tous les changements notables de `phil/mentions-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.2-alpha - 2026-12-29
+
+### Modifié
+
+- Les dépendances de développement prennent `phil/block-editor-bundle` 0.2, la version mineure publiée avec lui, et
+  aucune plus ancienne.
+
+### Sécurité
+
+- Exige `phil/notifications-bundle` 0.9.0-alpha, sa dernière version de sécurité ; les versions antérieures ne sont
+  plus acceptées.
 
 ## 0.3.1-alpha - 2026-12-26
 

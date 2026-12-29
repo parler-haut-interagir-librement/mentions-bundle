@@ -6,6 +6,18 @@ All notable changes to `phil/mentions-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.3.2-alpha - 2026-12-29
+
+### Changed
+
+- The development requirements take `phil/block-editor-bundle` 0.2, the minor version released with it, and no earlier
+  one.
+
+### Security
+
+- Requires `phil/notifications-bundle` 0.9.0-alpha, its latest security release; earlier versions are no longer
+  accepted.
+
 ## 0.3.1-alpha - 2026-12-26
 
 ### Changed
