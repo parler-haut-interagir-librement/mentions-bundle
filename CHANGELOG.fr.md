@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=3940df4f5aa1a892349335d91245d2b170191483f5ae57d76aec6ab958b43f1a -->
+<!-- phil-dev source-sha256=bea3393f10302e6f282a8027f84acc5e3fe7df012a2c6e9e6c5f807fe2eef813 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,34 @@
 Tous les changements notables de `phil/mentions-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.4.0-alpha - 2027-01-01
+
+**À la mise à niveau :** si l'application avait enregistré son propre exportateur ou effaceur sous le nom de module
+`mentions`, retirez-le : phil/privacy-bundle refuse deux modules du même nom.
+
+### Modifié
+
+- Accepte `phil/comments-bundle` 0.5, la version mineure qu'ouvre sa branche principale, en plus de 0.4.
+
+### Sécurité
+
+- Exige `phil/notifications-bundle` 0.10.0-alpha, sa dernière version de sécurité ; les versions antérieures ne sont
+  plus acceptées.
+- Avec `phil/privacy-bundle` 0.6.4 ou plus récent, les mentions d'un membre et celles qu'il a écrites font partie de ses
+  demandes d'accès et d'effacement ; elles manquaient aux deux, et un effacement déclaré fait laissait sa référence dans
+  la table. L'effacement supprime les mentions du membre et confie celles qu'il a écrites à `member:deleted-member`.
+  Voir [Données personnelles](doc/fr/recording.md#données-personnelles).
+
+### Ajouté
+
+- L'option `privacy.account_kind`, `user` par défaut, pour une application dont les personnes concernées sont de simples
+  identifiants, et le port `MemberMentions`, que les deux stockages implémentent.
+
+### Corrigé
+
+- Les mentions prennent la couleur de marque de PHIL UX, `--phil-color-brand-on-quiet` : la feuille de style lisait un
+  jeton qu'il ne déclare pas, et gardait un texte foncé sur une page sombre.
 
 ## 0.3.2-alpha - 2026-12-29
 

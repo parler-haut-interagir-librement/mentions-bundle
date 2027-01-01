@@ -6,6 +6,34 @@ All notable changes to `phil/mentions-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.4.0-alpha - 2027-01-01
+
+**When upgrading:** if the application registered an exporter or an eraser of its own under the module name `mentions`,
+remove it: phil/privacy-bundle refuses two modules of one name.
+
+### Changed
+
+- Accepts `phil/comments-bundle` 0.5, the minor version its main branch opens, as well as 0.4.
+
+### Security
+
+- Requires `phil/notifications-bundle` 0.10.0-alpha, its latest security release; earlier versions are no longer
+  accepted.
+- With `phil/privacy-bundle` 0.6.4 or later, the mentions of a member and those they wrote are part of their access and
+  erasure requests; they were missing from both, and an erasure reported done left their reference in the table. The
+  erasure deletes the mentions of the member and gives those they wrote to `member:deleted-member`. See [Personal
+  data](doc/recording.md#personal-data).
+
+### Added
+
+- The option `privacy.account_kind`, `user` by default, for an application whose data subjects are bare identifiers, and
+  the port `MemberMentions`, which both stores implement.
+
+### Fixed
+
+- The mentions take the brand colour of PHIL UX, `--phil-color-brand-on-quiet`: the stylesheet read a token it does not
+  declare, and kept a dark text in a dark page.
+
 ## 0.3.2-alpha - 2026-12-29
 
 ### Changed
